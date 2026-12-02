@@ -1,0 +1,19 @@
+.about {
+  padding: 80px 60px;
+  text-align: center;
+  background-color: #fff8ed;
+}
+
+.about h2 {
+  font-size: 32px;
+  color: #3a3025;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #75685a;
+}

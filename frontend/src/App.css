@@ -1,0 +1,203 @@
+/* Basic page settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+}
+/* Checkout Page */
+
+.checkout-container {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.checkout-container h1 {
+  text-align: center;
+  color: #b8860b;
+  margin-bottom: 10px;
+}
+.checkout-container p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkout-form label {
+  font-weight: 600;
+  color: #444;
+}
+.checkout-form input,
+.checkout-form textarea {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus {
+  border-color: #c5a03d;
+}
+
+.checkout-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.checkout-form button {
+  margin-top: 15px;
+  padding: 14px;
+  background: #b8860b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.checkout-form button:hover {
+  background: #967006;
+}
+
+@media (max-width: 600px) {
+  .checkout-container {
+    margin: 20px;
+    padding: 20px;
+  }
+}
+.checkout-btn {
+  display: inline-block;
+  margin: 15px 10px;
+  padding: 13px 25px;
+  background-color: #b8860b;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background-color: #967006;
+}
+/* Payment Page */
+
+.payment-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.payment-container h1 {
+  text-align: center;
+  color: #b8860b;
+}
+.payment-container p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.payment-option {
+  padding: 18px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.payment-option label {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+}
+.payment-option input {
+  margin-right: 12px;
+  accent-color: #b8860b;
+}
+
+.payment-container button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: #b8860b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.payment-container button:hover {
+  background: #967006;
+}
+@media (max-width: 600px) {
+  .payment-container {
+    margin: 20px;
+    padding: 20px;
+  }
+}
+/* Order Success Page */
+
+.success-container {
+  max-width: 650px;
+  margin: 70px auto;
+  padding: 45px 30px;
+  background: white;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+.success-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 20px;
+  background: #b8860b;
+  color: white;
+  border-radius: 50%;
+  font-size: 45px;
+  line-height: 75px;
+}
+
+.success-container h1 {
+  color: #b8860b;
+  margin-bottom: 15px;
+}
+
+.success-container p {
+  color: #666;
+  margin: 12px 0;
+  line-height: 1.6;
+}
+.success-container h3 {
+  color: #444;
+}
+
+@media (max-width: 600px) {
+  .success-container {
+    margin: 20px;
+    padding: 30px 20px;
+  }
+}

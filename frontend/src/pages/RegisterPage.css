@@ -1,0 +1,60 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f8f3e9;
+  font-family: Georgia, serif;
+}
+
+.register-page h1 {
+  color: #9b762e;
+  font-size: 36px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+.register-page h2 {
+  color: #4b3820;
+  margin-bottom: 25px;
+}
+
+.register-page form {
+  width: 320px;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.register-page input {
+  padding: 13px;
+  border: 1px solid #d6c29b;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.register-page button {
+  padding: 13px;
+  background: #a7823c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.register-page button:hover {
+  background: #806025;
+}
+
+.register-page p {
+  margin-top: 20px;
+  color: #4b3820;
+}
+
+.register-page a {
+  color: #a7823c;
+  font-weight: bold;
+}
